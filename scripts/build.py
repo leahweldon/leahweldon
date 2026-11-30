@@ -391,6 +391,19 @@ def motif(kind: str, x: float, y: float, w: float, h: float, t: dict, rng: rando
                 f'width="{bw - 3:.1f}" height="{bh:.1f}" rx="1.5" fill="{a if i == len(vals) - 1 else m}" '
                 f'opacity="{1 if i == len(vals) - 1 else 0.45}"/>'
             )
+    elif kind == "pianoroll":  # a piano roll: the tune in grey, the model's continuation in colour
+        notes = [(3, 2), (5, 1), (7, 2), (5, 1), (8, 3), (7, 1), (5, 2), (3, 2), (5, 1), (7, 2), (10, 2), (8, 1), (7, 3)]
+        unit = w / sum(d for _, d in notes)
+        cx = x
+        for i, (n, d) in enumerate(notes):
+            gen = i >= 7
+            out.append(
+                f'<rect class="grow" style="animation-delay:{i * 0.06:.2f}s" x="{cx:.1f}" y="{y + h - n * h / 11:.1f}" '
+                f'width="{d * unit - 2:.1f}" height="8" rx="2" fill="{a if gen else m}" opacity="{0.95 if gen else 0.5}"/>'
+            )
+            cx += d * unit
+        for k in range(1, 11):
+            out.insert(0, f'<line x1="{x}" x2="{x + w}" y1="{y + h - k * h / 11 + 4:.1f}" y2="{y + h - k * h / 11 + 4:.1f}" stroke="{line}" opacity="0.6"/>')
     return "".join(out)
 
 

@@ -22,7 +22,7 @@ I'm a software developer at **IBM** in Dublin. Before that I spent eight months 
 <a href="https://github.com/leahweldon/honeyjar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-honeyjar-dark.svg"><img alt="honeyjar: finds the credentials supply-chain worms steal from developer machines, locks them down and plants decoys. Zero network calls." src="assets/card-honeyjar-light.svg" width="49%"></picture></a>
 <a href="https://github.com/leahweldon/primordial"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-primordial-dark.svg"><img alt="Primordial: an evolution sandbox where creatures with neural-network brains evolve without a fitness function. 22 species in one 40,000-tick run." src="assets/card-primordial-light.svg" width="49%"></picture></a>
 <a href="https://github.com/leahweldon/emerald-isle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-emerald-isle-dark.svg"><img alt="Emerald Isle: a real-time renderer of Ireland in C++17 and OpenGL, with streamed terrain, shadows, water and GPU rain. 120 fps at 2560 × 1440." src="assets/card-emerald-isle-light.svg" width="49%"></picture></a>
-<a href="https://github.com/leahweldon/ghost"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ghost-dark.svg"><img alt="Ghost: shows what a stranger could work out from a post before you share it. Winner of the Privacy by Design track at the OpenAI Privacy Hackathon." src="assets/card-ghost-light.svg" width="49%"></picture></a>
+<a href="https://github.com/leahweldon/melody-transformer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-melody-transformer-dark.svg"><img alt="Melody Transformer: two decoder-only Transformers that write melodies one note at a time, evaluated on tunes they have never seen. 25.4 million parameters, retrained on Kaggle GPUs." src="assets/card-melody-transformer-light.svg" width="49%"></picture></a>
 <a href="https://github.com/leahweldon/Parallel-Multi-Kernel-Convolution"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-parallel-multi-kernel-convolution-dark.svg"><img alt="Parallel Convolution: a CNN convolution layer in C made up to 98 times faster with OpenMP, SSE and a cache-friendly layout." src="assets/card-parallel-multi-kernel-convolution-light.svg" width="49%"></picture></a>
 
 ### ~/play
@@ -49,13 +49,13 @@ Evasion isn't evenly spread: who a hateful statement targets changes how easily 
 
 **AI & ML**
 
-- [Melody Transformer](https://github.com/leahweldon/melody-transformer): two GPTs that write melodies, evaluated on held-out tunes
 - [Adversarial Search vs RL](https://github.com/leahweldon/Adversarial-Search-vs-RL): minimax, alpha-beta, Q-learning and a DQN head to head
 - [Maze Search vs MDP](https://github.com/leahweldon/Maze-Search-vs-MDP): DFS, BFS, A* and value/policy iteration on mazes up to 100×100
 - [Query Potter](https://github.com/leahweldon/Query-Potter): a Lucene search engine for TREC news (team)
 
 **Products**
 
+- [Ghost](https://github.com/leahweldon/ghost): shows what a stranger could work out from a post before you share it (team, winner at the OpenAI Privacy Hackathon)
 - [Code Gatekeeper](https://github.com/leahweldon/code-gatekeeper): Claude writes the code, a voice agent quizzes you on it (team, hackathon)
 - [Clarity Layer](https://github.com/leahweldon/Clarity-Layer): an adaptive reading workspace that explains every change it makes (team)
 - [Urban Data Logger](https://github.com/leahweldon/urban-data-logger): GPS, motion and weather, analysed on a dashboard

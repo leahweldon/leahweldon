@@ -76,15 +76,15 @@
       "demo": "https://leahweldon.github.io/emerald-isle/"
     },
     {
-      "repo": "ghost",
-      "title": "Ghost",
-      "meta": "2025 · typescript · react · privacy",
-      "text": "Shows what a stranger could work out from a post before you share it, and suggests a safer version. Runs entirely in the browser.",
-      "metric": "Winner",
-      "metric_label": "Privacy by Design track, OpenAI Privacy Hackathon",
-      "motif": "highlight",
-      "link": "https://github.com/leahweldon/ghost",
-      "demo": "https://leahweldon.github.io/ghost/"
+      "repo": "melody-transformer",
+      "title": "Melody Transformer",
+      "meta": "2025 · python · pytorch · kaggle",
+      "text": "Two decoder-only Transformers that write melodies one note at a time, evaluated on tunes they have never seen. Listen in the browser.",
+      "metric": "25.4M",
+      "metric_label": "parameters, retrained from scratch on Kaggle GPUs",
+      "motif": "pianoroll",
+      "link": "https://github.com/leahweldon/melody-transformer",
+      "demo": "https://leahweldon.github.io/melody-transformer/"
     },
     {
       "repo": "Parallel-Multi-Kernel-Convolution",
