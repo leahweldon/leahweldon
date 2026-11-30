@@ -1,0 +1,87 @@
+<a href="https://leahweldon.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img alt="Leah Weldon, software developer at IBM in Dublin. Her name drawn in shimmering dots, with a terminal line typing what she works on and her latest push." src="assets/header-light.svg" width="100%">
+  </picture>
+</a>
+
+I build software that holds up under scrutiny, and systems where interesting behaviour emerges on its own.
+
+I'm a software developer at **IBM** in Dublin. Before that I spent eight months as an intern on IBM Process Mining, building agentic RAG features with Granite models. I studied Computer Science at **Trinity College Dublin**: a first-class BA, then an MCS with Distinction, with a dissertation on how toxicity classifiers fail, and for whom.
+
+[**leahweldon.com**](https://leahweldon.com) · [LinkedIn](https://www.linkedin.com/in/leahweldon) · [the 30-second version](https://leahweldon.com/#tldr) · [arcade](https://leahweldon.com/#arcade)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/awards-dark.svg">
+  <img alt="Awards: winner and Industry Award, SwEng Projects Showcase 2024 (CodeCraft); joint winner, OpenAI × Ormeau Labs hackathon (Sync); winner of the Privacy by Design track, OpenAI Privacy Hackathon 2025 (Ghost); MCS with Distinction and a First Class BA from Trinity College Dublin." src="assets/awards-light.svg" width="100%">
+</picture>
+
+### ~/selected-work
+
+<a href="https://github.com/leahweldon/mscs-dissertation-fairness-robustness"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mscs-dissertation-fairness-robustness-dark.svg"><img alt="Fairness and Robustness, my MSc dissertation: four toxicity classifiers stress-tested for group fairness, adversarial robustness and calibration. 92% of reworded attacks on some groups get past Toxic-BERT." src="assets/card-mscs-dissertation-fairness-robustness-light.svg" width="49%"></picture></a>
+<a href="https://github.com/leahweldon/honeyjar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-honeyjar-dark.svg"><img alt="honeyjar: finds the credentials supply-chain worms steal from developer machines, locks them down and plants decoys. Zero network calls." src="assets/card-honeyjar-light.svg" width="49%"></picture></a>
+<a href="https://github.com/leahweldon/primordial"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-primordial-dark.svg"><img alt="Primordial: an evolution sandbox where creatures with neural-network brains evolve without a fitness function. 22 species in one 40,000-tick run." src="assets/card-primordial-light.svg" width="49%"></picture></a>
+<a href="https://github.com/leahweldon/emerald-isle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-emerald-isle-dark.svg"><img alt="Emerald Isle: a real-time renderer of Ireland in C++17 and OpenGL, with streamed terrain, shadows, water and GPU rain. 120 fps at 2560 × 1440." src="assets/card-emerald-isle-light.svg" width="49%"></picture></a>
+<a href="https://github.com/leahweldon/ghost"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ghost-dark.svg"><img alt="Ghost: shows what a stranger could work out from a post before you share it. Winner of the Privacy by Design track at the OpenAI Privacy Hackathon." src="assets/card-ghost-light.svg" width="49%"></picture></a>
+<a href="https://github.com/leahweldon/Parallel-Multi-Kernel-Convolution"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-parallel-multi-kernel-convolution-dark.svg"><img alt="Parallel Convolution: a CNN convolution layer in C made up to 98 times faster with OpenMP, SSE and a cache-friendly layout." src="assets/card-parallel-multi-kernel-convolution-light.svg" width="49%"></picture></a>
+
+### ~/play
+
+Things you can open in a browser right now:
+
+[Emerald Isle](https://leahweldon.github.io/emerald-isle/) (fly over Ireland) · [Primordial](https://primordial-xpdg.onrender.com) (watch evolution live) · [Ghost](https://leahweldon.github.io/ghost/) (scan a post) · [Code Gatekeeper](https://leahweldon.github.io/code-gatekeeper/) (pass the quiz to ship) · [Melody Masters](https://leahweldon.github.io/Melody-Masters/) (name the genre by ear) · [Melody Transformer](https://leahweldon.github.io/melody-transformer/) (hear a GPT's melodies) · [Urban Data Logger](https://leahweldon.github.io/urban-data-logger/) (journey dashboard) · [The Trials of the Mind](https://leahweldon.github.io/The-Trials-of-the-Mind/) (a branching mystery)
+
+### ~/explore-the-research
+
+<a href="https://leahweldon.com/#research">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/research-dark.svg">
+    <img alt="Bar chart from my dissertation: how often meaning-preserving rewrites slip hateful content past Toxic-BERT, by target group. 91.7% for immigrants, Muslims and women; 83.3% for disabled, Jewish and Mexican people; 66.7% for Black and trans people; 58.3% for LGBTQ people; not applicable for Asian people, who weren't flagged before the attack." src="assets/research-light.svg" width="100%">
+  </picture>
+</a>
+
+Evasion isn't evenly spread: who a hateful statement targets changes how easily a reworded version gets through. [Try the swap test and the other models on my site →](https://leahweldon.com/#research)
+
+### ~/more
+
+<details>
+<summary><b>15 more projects</b>: ML, products, Haskell, embedded C, games and maths</summary>
+
+**AI & ML**
+
+- [Melody Transformer](https://github.com/leahweldon/melody-transformer): two GPTs that write melodies, evaluated on held-out tunes
+- [Adversarial Search vs RL](https://github.com/leahweldon/Adversarial-Search-vs-RL): minimax, alpha-beta, Q-learning and a DQN head to head
+- [Maze Search vs MDP](https://github.com/leahweldon/Maze-Search-vs-MDP): DFS, BFS, A* and value/policy iteration on mazes up to 100×100
+- [Query Potter](https://github.com/leahweldon/Query-Potter): a Lucene search engine for TREC news (team)
+
+**Products**
+
+- [Code Gatekeeper](https://github.com/leahweldon/code-gatekeeper): Claude writes the code, a voice agent quizzes you on it (team, hackathon)
+- [Clarity Layer](https://github.com/leahweldon/Clarity-Layer): an adaptive reading workspace that explains every change it makes (team)
+- [Urban Data Logger](https://github.com/leahweldon/urban-data-logger): GPS, motion and weather, analysed on a dashboard
+
+**Languages & systems**
+
+- [Haskell Image Server](https://github.com/leahweldon/Haskell-Image-Server): a drawing EDSL with a web gallery
+- [Minesweeper-o-Matic](https://github.com/leahweldon/Minesweeper-o-Matic): Minesweeper in Haskell with a deducing assistant
+- [Morse Code Game](https://github.com/leahweldon/Microprocessor-Systems-Morse-Code-Game): C and ARM assembly on a Raspberry Pi Pico (team)
+- [Zebra Puzzle Solver](https://github.com/leahweldon/Zebra-Puzzle-Solver): constraint propagation in Java
+
+**Games & maths**
+
+- [Melody Masters](https://github.com/leahweldon/Melody-Masters): every note synthesised live with the Web Audio API
+- [The Trials of the Mind](https://github.com/leahweldon/The-Trials-of-the-Mind): an illustrated Twine mystery with 8 endings (team)
+- [Gambler's Ruin](https://github.com/leahweldon/Gamblers-Ruin-Monte-Carlo): absorbing Markov chains checked against 100,000 simulated games
+
+**Everything else**
+
+- [College](https://github.com/leahweldon/College): five years of Trinity coursework, from ARM assembly and VHDL to the dissertation
+
+</details>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <img alt="The languages across my public repositories, by bytes of code, updated daily." src="assets/languages-light.svg" width="100%">
+</picture>
+
+<sub>This profile redraws itself every day. A GitHub Action fetches the latest numbers, and [`scripts/build.py`](scripts/build.py) draws every image above in both of my site's themes, with fonts subset and embedded.</sub>

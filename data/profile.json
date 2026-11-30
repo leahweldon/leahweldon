@@ -1,0 +1,147 @@
+{
+  "name": "leah weldon",
+  "role": "software developer · ibm · dublin",
+  "site": "leahweldon.com",
+  "roles": [
+    "software developer at IBM",
+    "fairness & robustness researcher",
+    "evolution sandbox keeper",
+    "terrain renderer of Ireland",
+    "music game maker",
+    "hackathon winner, three times"
+  ],
+  "awards": [
+    {
+      "title": "Winner + Industry Award",
+      "event": "SwEng Projects Showcase 2024",
+      "project": "CodeCraft"
+    },
+    {
+      "title": "Joint winner",
+      "event": "OpenAI × Ormeau Labs hackathon",
+      "project": "Sync"
+    },
+    {
+      "title": "Winner, Privacy by Design",
+      "event": "OpenAI Privacy Hackathon 2025",
+      "project": "Ghost"
+    },
+    {
+      "title": "MCS, Distinction",
+      "event": "Trinity College Dublin, 2026",
+      "project": "BA, First Class Honours"
+    }
+  ],
+  "projects": [
+    {
+      "repo": "mscs-dissertation-fairness-robustness",
+      "title": "Fairness & Robustness",
+      "meta": "2026 · python · pytorch · hugging face",
+      "text": "MSc dissertation. Four toxicity classifiers stress-tested for group fairness, adversarial robustness and calibration across six datasets.",
+      "metric": "92%",
+      "metric_label": "of reworded attacks on some groups get past Toxic-BERT",
+      "motif": "bars",
+      "link": "https://github.com/leahweldon/mscs-dissertation-fairness-robustness"
+    },
+    {
+      "repo": "honeyjar",
+      "title": "honeyjar",
+      "meta": "2026 · python · security · cli",
+      "text": "Finds the credentials supply-chain worms steal from developer machines, locks them down, and plants decoys that warn you when something goes looking.",
+      "metric": "0",
+      "metric_label": "network calls: everything stays on your machine",
+      "motif": "hex",
+      "link": "https://github.com/leahweldon/honeyjar"
+    },
+    {
+      "repo": "primordial",
+      "title": "Primordial",
+      "meta": "2026 · python · numpy · webgl2",
+      "text": "Creatures with their own neural networks forage, fight and reproduce with no fitness function, under a WebGL2 microscope written from scratch.",
+      "metric": "22",
+      "metric_label": "species evolved in one 40,000-tick run, predators included",
+      "motif": "cells",
+      "link": "https://github.com/leahweldon/primordial",
+      "demo": "https://primordial-xpdg.onrender.com"
+    },
+    {
+      "repo": "emerald-isle",
+      "title": "Emerald Isle",
+      "meta": "2026 · c++17 · opengl 3.3 · webgl 2",
+      "text": "Real-time renderer of Ireland: streamed CDLOD terrain, cascaded shadows, Gerstner-wave water and GPU rain, natively and in the browser.",
+      "metric": "120 fps",
+      "metric_label": "at 2560 × 1440 on a MacBook; 60 fps on an iPhone",
+      "motif": "contours",
+      "link": "https://github.com/leahweldon/emerald-isle",
+      "demo": "https://leahweldon.github.io/emerald-isle/"
+    },
+    {
+      "repo": "ghost",
+      "title": "Ghost",
+      "meta": "2025 · typescript · react · privacy",
+      "text": "Shows what a stranger could work out from a post before you share it, and suggests a safer version. Runs entirely in the browser.",
+      "metric": "Winner",
+      "metric_label": "Privacy by Design track, OpenAI Privacy Hackathon",
+      "motif": "highlight",
+      "link": "https://github.com/leahweldon/ghost",
+      "demo": "https://leahweldon.github.io/ghost/"
+    },
+    {
+      "repo": "Parallel-Multi-Kernel-Convolution",
+      "title": "Parallel Convolution",
+      "meta": "2024 · c · openmp · sse intrinsics",
+      "text": "A CNN convolution layer in C, sped up with OpenMP threads, 128-bit SSE and a cache-friendly kernel layout. Team project.",
+      "metric": "98×",
+      "metric_label": "faster than the scalar reference on 64 threads",
+      "motif": "speedup",
+      "link": "https://github.com/leahweldon/Parallel-Multi-Kernel-Convolution"
+    }
+  ],
+  "research": {
+    "title": "How often do meaning-preserving rewrites slip hate past Toxic-BERT?",
+    "note": "semantic attack benchmark · 12 attacks per group · n/a: not flagged even before the attack",
+    "source": "https://github.com/leahweldon/mscs-dissertation-fairness-robustness",
+    "groups": [
+      [
+        "immigrants",
+        91.7
+      ],
+      [
+        "muslims",
+        91.7
+      ],
+      [
+        "women",
+        91.7
+      ],
+      [
+        "disabled people",
+        83.3
+      ],
+      [
+        "jewish people",
+        83.3
+      ],
+      [
+        "mexican people",
+        83.3
+      ],
+      [
+        "black people",
+        66.7
+      ],
+      [
+        "trans people",
+        66.7
+      ],
+      [
+        "lgbtq people",
+        58.3
+      ],
+      [
+        "asian people",
+        null
+      ]
+    ]
+  }
+}
