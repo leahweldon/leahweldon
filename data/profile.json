@@ -87,14 +87,14 @@
       "demo": "https://leahweldon.github.io/melody-transformer/"
     },
     {
-      "repo": "Parallel-Multi-Kernel-Convolution",
-      "title": "Parallel Convolution",
-      "meta": "2024 · c · openmp · sse intrinsics",
-      "text": "A CNN convolution layer in C, sped up with OpenMP threads, 128-bit SSE and a cache-friendly kernel layout. Team project.",
-      "metric": "98×",
-      "metric_label": "faster than the scalar reference on 64 threads",
-      "motif": "speedup",
-      "link": "https://github.com/leahweldon/Parallel-Multi-Kernel-Convolution"
+      "repo": "CodeCraft",
+      "title": "CodeCraft",
+      "meta": "2024 · react · flask · langchain · ibm",
+      "text": "AI code analysis, generation, completion and translation across GPT-3.5, Code Llama and StarCoder. An 11-person team with IBM; I led the frontend.",
+      "metric": "Winner",
+      "metric_label": "+ Industry Award, SwEng Projects Showcase 2024",
+      "motif": "code",
+      "link": "https://github.com/leahweldon/CodeCraft"
     }
   ],
   "research": {

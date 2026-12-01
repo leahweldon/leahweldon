@@ -25,7 +25,7 @@ I studied Computer Science at **Trinity College Dublin**, with a First Class BA 
 <a href="https://github.com/leahweldon/primordial"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-primordial-dark.svg"><img alt="Primordial: an evolution sandbox where creatures with neural-network brains evolve without a fitness function. 22 species in one 40,000-tick run." src="assets/card-primordial-light.svg" width="49%"></picture></a>
 <a href="https://github.com/leahweldon/emerald-isle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-emerald-isle-dark.svg"><img alt="Emerald Isle: a real-time renderer of Ireland in C++17 and OpenGL, with streamed terrain, shadows, water and GPU rain. 120 fps at 2560 × 1440." src="assets/card-emerald-isle-light.svg" width="49%"></picture></a>
 <a href="https://github.com/leahweldon/melody-transformer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-melody-transformer-dark.svg"><img alt="Melody Transformer: two decoder-only Transformers that write melodies one note at a time, evaluated on tunes they have never seen. 25.4 million parameters, retrained on Kaggle GPUs." src="assets/card-melody-transformer-light.svg" width="49%"></picture></a>
-<a href="https://github.com/leahweldon/Parallel-Multi-Kernel-Convolution"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-parallel-multi-kernel-convolution-dark.svg"><img alt="Parallel Convolution: a CNN convolution layer in C made up to 98 times faster with OpenMP, SSE and a cache-friendly layout." src="assets/card-parallel-multi-kernel-convolution-light.svg" width="49%"></picture></a>
+<a href="https://github.com/leahweldon/CodeCraft"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-codecraft-dark.svg"><img alt="CodeCraft: AI code analysis, generation, completion and translation across GPT-3.5, Code Llama and StarCoder, built by an 11-person team with IBM, where I led the frontend. Winner and Industry Award, SwEng Projects Showcase 2024." src="assets/card-codecraft-light.svg" width="49%"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-play-dark.svg"><img alt="~/play" src="assets/h-play-light.svg" width="100%"></picture>
 
@@ -52,7 +52,7 @@ Evasion isn't evenly spread: who a hateful statement targets changes how easily 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-more-dark.svg"><img alt="~/more" src="assets/h-more-light.svg" width="100%"></picture>
 
 <details>
-<summary><b>15 more projects</b>: ML, products, Haskell, embedded C, games and maths</summary>
+<summary><b>16 more projects</b>: ML, products, Haskell, embedded C, games and maths</summary>
 
 **AI & ML**
 
@@ -69,6 +69,7 @@ Evasion isn't evenly spread: who a hateful statement targets changes how easily 
 
 **Languages & systems**
 
+- [Parallel Convolution](https://github.com/leahweldon/Parallel-Multi-Kernel-Convolution): a CNN convolution layer in C, up to 98× faster with OpenMP, SSE and a cache-friendly layout (team)
 - [Haskell Image Server](https://github.com/leahweldon/Haskell-Image-Server): a drawing EDSL with a web gallery
 - [Minesweeper-o-Matic](https://github.com/leahweldon/Minesweeper-o-Matic): Minesweeper in Haskell with a deducing assistant
 - [Morse Code Game](https://github.com/leahweldon/Microprocessor-Systems-Morse-Code-Game): C and ARM assembly on a Raspberry Pi Pico (team)
