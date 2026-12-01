@@ -522,6 +522,34 @@ def languages(stats: dict, theme: str) -> Svg:
     return svg
 
 
+# ---------------------------------------------------------------- section headings
+
+SECTIONS = [
+    ("selected-work", "six projects, with the result each is proudest of"),
+    ("play", "runs in your browser, nothing to install"),
+    ("explore-the-research", "from my MSc dissertation"),
+    ("more", "everything else, by area"),
+]
+
+
+def section(slug: str, note: str, theme: str) -> Svg:
+    t = THEMES[theme]
+    W, H = 1000, 64
+    svg = Svg(W, H, f"~/{slug}: {note}")
+    y = 40
+    svg.text(0, y, "~/", "mono-medium", 22, t["accent"])
+    x = text_width("~/", "mono-medium", 22) + 2
+    svg.text(x, y, slug, "mono-medium", 22, t["text"])
+    x += text_width(slug, "mono-medium", 22) + 6
+    svg.add(f'<rect class="cur" x="{x:.0f}" y="{y - 17}" width="11" height="21" fill="{t["accent"]}"/>')
+    x += 30
+    nw = text_width(note, "mono", 12)
+    svg.add(f'<line x1="{x:.0f}" y1="{y - 7}" x2="{W - nw - 18:.0f}" y2="{y - 7}" stroke="{t["line"]}" stroke-dasharray="2 5"/>')
+    svg.text(W, y - 3, note, "mono", 12, t["muted"], anchor="end")
+    svg.css.append(".cur{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}")
+    return svg
+
+
 def main() -> None:
     data = json.loads((ROOT / "data" / "profile.json").read_text())
     stats = json.loads((ROOT / "data" / "stats.json").read_text())
@@ -531,6 +559,8 @@ def main() -> None:
         save("awards", theme, awards(data, theme))
         save("research", theme, research(data["research"], theme))
         save("languages", theme, languages(stats, theme))
+        for slug, note in SECTIONS:
+            save(f"h-{slug}", theme, section(slug, note, theme))
         for p in data["projects"]:
             save(f"card-{p['repo'].lower()}", theme, card(p, theme))
     print(f"built {len(list(ASSETS.glob('*.svg')))} images")

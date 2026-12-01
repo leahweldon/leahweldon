@@ -16,7 +16,7 @@ I studied Computer Science at **Trinity College Dublin**, with a First Class BA 
   <img alt="Awards: winner and Industry Award, SwEng Projects Showcase 2024 (CodeCraft); joint winner, OpenAI × Ormeau Labs hackathon (Sync); winner of the Privacy by Design track, OpenAI Privacy Hackathon 2025 (Ghost); MCS with Distinction and a First Class BA from Trinity College Dublin." src="assets/awards-light.svg" width="100%">
 </picture>
 
-### ~/selected-work
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-selected-work-dark.svg"><img alt="~/selected-work" src="assets/h-selected-work-light.svg" width="100%"></picture>
 
 <a href="https://github.com/leahweldon/mscs-dissertation-fairness-robustness"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mscs-dissertation-fairness-robustness-dark.svg"><img alt="Fairness and Robustness, my MSc dissertation: four toxicity classifiers stress-tested for group fairness, adversarial robustness and calibration. 92% of reworded attacks on some groups get past Toxic-BERT." src="assets/card-mscs-dissertation-fairness-robustness-light.svg" width="49%"></picture></a>
 <a href="https://github.com/leahweldon/honeyjar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-honeyjar-dark.svg"><img alt="honeyjar: finds the credentials supply-chain worms steal from developer machines, locks them down and plants decoys. Zero network calls." src="assets/card-honeyjar-light.svg" width="49%"></picture></a>
@@ -25,13 +25,11 @@ I studied Computer Science at **Trinity College Dublin**, with a First Class BA 
 <a href="https://github.com/leahweldon/melody-transformer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-melody-transformer-dark.svg"><img alt="Melody Transformer: two decoder-only Transformers that write melodies one note at a time, evaluated on tunes they have never seen. 25.4 million parameters, retrained on Kaggle GPUs." src="assets/card-melody-transformer-light.svg" width="49%"></picture></a>
 <a href="https://github.com/leahweldon/Parallel-Multi-Kernel-Convolution"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-parallel-multi-kernel-convolution-dark.svg"><img alt="Parallel Convolution: a CNN convolution layer in C made up to 98 times faster with OpenMP, SSE and a cache-friendly layout." src="assets/card-parallel-multi-kernel-convolution-light.svg" width="49%"></picture></a>
 
-### ~/play
-
-Things you can open in a browser right now:
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-play-dark.svg"><img alt="~/play" src="assets/h-play-light.svg" width="100%"></picture>
 
 [Emerald Isle](https://leahweldon.github.io/emerald-isle/) (fly over Ireland) · [Primordial](https://primordial-xpdg.onrender.com) (watch evolution live) · [Ghost](https://leahweldon.github.io/ghost/) (scan a post) · [Code Gatekeeper](https://leahweldon.github.io/code-gatekeeper/) (pass the quiz to ship) · [Melody Masters](https://leahweldon.github.io/Melody-Masters/) (name the genre by ear) · [Melody Transformer](https://leahweldon.github.io/melody-transformer/) (hear a GPT's melodies) · [Urban Data Logger](https://leahweldon.github.io/urban-data-logger/) (journey dashboard) · [The Trials of the Mind](https://leahweldon.github.io/The-Trials-of-the-Mind/) (a branching mystery)
 
-### ~/explore-the-research
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-explore-the-research-dark.svg"><img alt="~/explore-the-research" src="assets/h-explore-the-research-light.svg" width="100%"></picture>
 
 <a href="https://leahweldon.com/#research">
   <picture>
@@ -42,7 +40,7 @@ Things you can open in a browser right now:
 
 Evasion isn't evenly spread: who a hateful statement targets changes how easily a reworded version gets through. [Try the swap test and the other models on my site →](https://leahweldon.com/#research)
 
-### ~/more
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-more-dark.svg"><img alt="~/more" src="assets/h-more-light.svg" width="100%"></picture>
 
 <details>
 <summary><b>15 more projects</b>: ML, products, Haskell, embedded C, games and maths</summary>
