@@ -143,5 +143,80 @@
         null
       ]
     ]
-  }
+  },
+  "links": [
+    {
+      "id": "site",
+      "label": "leahweldon.com",
+      "url": "https://leahweldon.com"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/leahweldon"
+    },
+    {
+      "id": "huggingface",
+      "label": "Hugging Face",
+      "url": "https://huggingface.co/weldonl"
+    }
+  ],
+  "play": [
+    {
+      "id": "emerald-isle",
+      "title": "Emerald Isle",
+      "what": "fly over Ireland",
+      "stack": "c++ · webgl 2",
+      "url": "https://leahweldon.github.io/emerald-isle/"
+    },
+    {
+      "id": "primordial",
+      "title": "Primordial",
+      "what": "watch evolution live",
+      "stack": "python · webgl2",
+      "url": "https://primordial-xpdg.onrender.com"
+    },
+    {
+      "id": "melody-transformer",
+      "title": "Melody Transformer",
+      "what": "hear a GPT's melodies",
+      "stack": "pytorch · web audio",
+      "url": "https://leahweldon.github.io/melody-transformer/"
+    },
+    {
+      "id": "melody-masters",
+      "title": "Melody Masters",
+      "what": "name the genre by ear",
+      "stack": "web audio api",
+      "url": "https://leahweldon.github.io/Melody-Masters/"
+    },
+    {
+      "id": "ghost",
+      "title": "Ghost",
+      "what": "scan a post before you share it",
+      "stack": "react · on-device",
+      "url": "https://leahweldon.github.io/ghost/"
+    },
+    {
+      "id": "code-gatekeeper",
+      "title": "Code Gatekeeper",
+      "what": "pass the quiz to ship",
+      "stack": "react · voice ai",
+      "url": "https://leahweldon.github.io/code-gatekeeper/"
+    },
+    {
+      "id": "urban-data-logger",
+      "title": "Urban Data Logger",
+      "what": "explore a journey dashboard",
+      "stack": "vue · leaflet",
+      "url": "https://leahweldon.github.io/urban-data-logger/"
+    },
+    {
+      "id": "trials-of-the-mind",
+      "title": "Trials of the Mind",
+      "what": "solve a branching mystery",
+      "stack": "twine · 8 endings",
+      "url": "https://leahweldon.github.io/The-Trials-of-the-Mind/"
+    }
+  ]
 }

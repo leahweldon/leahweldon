@@ -550,6 +550,36 @@ def section(slug: str, note: str, theme: str) -> Svg:
     return svg
 
 
+# ---------------------------------------------------------------- links and play tiles
+
+
+def link_pill(label: str, theme: str, primary: bool) -> Svg:
+    t = THEMES[theme]
+    tw = text_width(label + "  ↗", "mono-medium", 14)
+    W, H = int(tw + 44), 42
+    svg = Svg(W, H, label)
+    svg.add(
+        f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="{H / 2 - 1}" '
+        f'fill="{t["accent"] if primary else t["bg"]}" stroke="{t["accent"] if primary else t["line"]}"/>'
+    )
+    svg.text(W / 2, 26.5, label + "  ↗", "mono-medium", 14, t["on_accent"] if primary else t["text"], anchor="middle")
+    return svg
+
+
+def play_tile(p: dict, theme: str) -> Svg:
+    t = THEMES[theme]
+    W, H = 240, 132
+    svg = Svg(W, H, f"{p['title']}: {p['what']}. Opens the live demo.")
+    frame(svg, t, 12)
+    svg.text(18, 30, p["stack"], "mono", 10.5, t["muted"])
+    svg.text(18, 62, p["title"], "serif", 24, t["text"])
+    svg.text(18, 86, p["what"], "sans", 12.5, t["soft"])
+    svg.add(f'<circle cx="26" cy="110" r="8" fill="{t["accent"]}"/>')
+    svg.add(f'<path d="M23.5 106 L30 110 L23.5 114 Z" fill="{t["on_accent"]}"/>')
+    svg.text(42, 114, "open", "mono", 11, t["accent"])
+    return svg
+
+
 def main() -> None:
     data = json.loads((ROOT / "data" / "profile.json").read_text())
     stats = json.loads((ROOT / "data" / "stats.json").read_text())
@@ -559,6 +589,10 @@ def main() -> None:
         save("awards", theme, awards(data, theme))
         save("research", theme, research(data["research"], theme))
         save("languages", theme, languages(stats, theme))
+        for i, link in enumerate(data["links"]):
+            save(f"link-{link['id']}", theme, link_pill(link["label"], theme, i == 0))
+        for p in data["play"]:
+            save(f"play-{p['id']}", theme, play_tile(p, theme))
         for slug, note in SECTIONS:
             save(f"h-{slug}", theme, section(slug, note, theme))
         for p in data["projects"]:

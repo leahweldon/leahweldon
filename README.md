@@ -9,7 +9,9 @@ I'm a software developer at **IBM** in Dublin. Before that, I spent eight months
 
 I studied Computer Science at **Trinity College Dublin**, with a First Class BA and an MCS with Distinction. My dissertation measured how toxicity classifiers fail, and for whom.
 
-[leahweldon.com](https://leahweldon.com) · [LinkedIn](https://www.linkedin.com/in/leahweldon) · [Hugging Face](https://huggingface.co/weldonl)
+<a href="https://leahweldon.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-site-dark.svg"><img alt="leahweldon.com" src="assets/link-site-light.svg"></picture></a>
+<a href="https://www.linkedin.com/in/leahweldon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img alt="LinkedIn" src="assets/link-linkedin-light.svg"></picture></a>
+<a href="https://huggingface.co/weldonl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-huggingface-dark.svg"><img alt="Hugging Face" src="assets/link-huggingface-light.svg"></picture></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/awards-dark.svg">
@@ -27,7 +29,14 @@ I studied Computer Science at **Trinity College Dublin**, with a First Class BA 
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-play-dark.svg"><img alt="~/play" src="assets/h-play-light.svg" width="100%"></picture>
 
-[Emerald Isle](https://leahweldon.github.io/emerald-isle/) (fly over Ireland) · [Primordial](https://primordial-xpdg.onrender.com) (watch evolution live) · [Ghost](https://leahweldon.github.io/ghost/) (scan a post) · [Code Gatekeeper](https://leahweldon.github.io/code-gatekeeper/) (pass the quiz to ship) · [Melody Masters](https://leahweldon.github.io/Melody-Masters/) (name the genre by ear) · [Melody Transformer](https://leahweldon.github.io/melody-transformer/) (hear a GPT's melodies) · [Urban Data Logger](https://leahweldon.github.io/urban-data-logger/) (journey dashboard) · [The Trials of the Mind](https://leahweldon.github.io/The-Trials-of-the-Mind/) (a branching mystery)
+<a href="https://leahweldon.github.io/emerald-isle/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/play-emerald-isle-dark.svg"><img alt="Emerald Isle: fly over Ireland" src="assets/play-emerald-isle-light.svg" width="24%"></picture></a>
+<a href="https://primordial-xpdg.onrender.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/play-primordial-dark.svg"><img alt="Primordial: watch evolution live" src="assets/play-primordial-light.svg" width="24%"></picture></a>
+<a href="https://leahweldon.github.io/melody-transformer/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/play-melody-transformer-dark.svg"><img alt="Melody Transformer: hear a GPT's melodies" src="assets/play-melody-transformer-light.svg" width="24%"></picture></a>
+<a href="https://leahweldon.github.io/Melody-Masters/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/play-melody-masters-dark.svg"><img alt="Melody Masters: name the genre by ear" src="assets/play-melody-masters-light.svg" width="24%"></picture></a>
+<a href="https://leahweldon.github.io/ghost/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/play-ghost-dark.svg"><img alt="Ghost: scan a post before you share it" src="assets/play-ghost-light.svg" width="24%"></picture></a>
+<a href="https://leahweldon.github.io/code-gatekeeper/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/play-code-gatekeeper-dark.svg"><img alt="Code Gatekeeper: pass the quiz to ship" src="assets/play-code-gatekeeper-light.svg" width="24%"></picture></a>
+<a href="https://leahweldon.github.io/urban-data-logger/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/play-urban-data-logger-dark.svg"><img alt="Urban Data Logger: explore a journey dashboard" src="assets/play-urban-data-logger-light.svg" width="24%"></picture></a>
+<a href="https://leahweldon.github.io/The-Trials-of-the-Mind/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/play-trials-of-the-mind-dark.svg"><img alt="Trials of the Mind: solve a branching mystery" src="assets/play-trials-of-the-mind-light.svg" width="24%"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-explore-the-research-dark.svg"><img alt="~/explore-the-research" src="assets/h-explore-the-research-light.svg" width="100%"></picture>
 
