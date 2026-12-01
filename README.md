@@ -5,11 +5,11 @@
   </picture>
 </a>
 
-I build software that holds up under scrutiny, and systems where interesting behaviour emerges on its own.
+I'm a software developer at **IBM** in Dublin. Before that, I spent eight months as an intern on IBM Process Mining, building agentic RAG features with Granite models.
 
-I'm a software developer at **IBM** in Dublin. Before that I spent eight months as an intern on IBM Process Mining, building agentic RAG features with Granite models. I studied Computer Science at **Trinity College Dublin**: a first-class BA, then an MCS with Distinction, with a dissertation on how toxicity classifiers fail, and for whom.
+I studied Computer Science at **Trinity College Dublin**, with a First Class BA and an MCS with Distinction. My dissertation measured how toxicity classifiers fail, and for whom.
 
-[**leahweldon.com**](https://leahweldon.com) · [LinkedIn](https://www.linkedin.com/in/leahweldon) · [the 30-second version](https://leahweldon.com/#tldr) · [arcade](https://leahweldon.com/#arcade)
+[leahweldon.com](https://leahweldon.com) · [LinkedIn](https://www.linkedin.com/in/leahweldon) · [Hugging Face](https://huggingface.co/weldonl)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/awards-dark.svg">
